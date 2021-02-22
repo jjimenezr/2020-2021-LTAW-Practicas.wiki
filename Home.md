@@ -47,3 +47,10 @@ Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea m
 |    equipo     | marca | procesador | RAM | tarjeta gráfica |  sistema operativo |
 |---------|-------|------|------|-----|------|
 |  ordenador portátil |   HP OMEN   |   Intel Core I7 9th Gen @ 2.6 GHz  |   16 GB  |  Nvidia Geforce GTX 1650 |  Windows 10 64 bits |
+
+# Enlaces de Interes
+* [One Piece](https://onepiece.fandom.com/es/wiki/One_Piece_Wiki)
+* [HP](https://store.hp.com/SpainStore/Merch/Default.aspx?gclid=CjwKCAiAyc2BBhAaEiwA44-wWwjLkZo-WCA9hzZB2lOvAzCmayhwTYGL6lV-ErE84GgCncUCE1AJ4hoCL94QAvD_BwE&gclsrc=aw.ds)
+* [MyTeachingURJC](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L2:-Practica-0_2)
+* [ObiJuan](https://github.com/Obijuan)
+* [URJC](https://www.urjc.es/)
