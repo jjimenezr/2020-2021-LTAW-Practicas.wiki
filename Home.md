@@ -2,7 +2,7 @@
 # Índice
 * [Detalles del autor](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-del-autor)
     * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios)
-    * Reales
+    * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales)
 * Detalles técnicos
     * Ficticios
     * Reales
@@ -25,7 +25,7 @@ He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerc
 Puedes ver otras prácticas como son:
 * Ptavi
 * Csaai
-* Gyv 3D  
+* Gyv 3D
 Me puedes encontrar en:
 * Twitter
 * Instagram
