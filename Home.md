@@ -30,3 +30,20 @@ He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerc
     * [Twitter](https://twitter.com/Jjimenezramiro)
     * [Instagram](https://www.instagram.com/j.jimenezramiro/)
     * [Github](https://github.com/jjimenezr)   
+
+# Detalles Técnicos
+Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea más fácil
+
+## Ficticios
+* fruta del diablo: Mera Mera
+* Barco pirata
+* Bote individual
+* Haki
+    * Observación
+    * Armadura
+    * rey
+
+## Reales
+|    equipo     | marca | procesador | RAM | tarjeta gráfica |  sistema operativo |
+|---------|-------|------|------|-----|------|
+|  ordenador portátil |   HP OMEN   |   Intel Core I7 9th Gen @ 2.6 GHz  |   16 GB  |  Nvidia Geforce GTX 1650 |  Windows 10 64 bits |
