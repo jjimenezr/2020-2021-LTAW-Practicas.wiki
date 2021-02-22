@@ -38,10 +38,10 @@ Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea m
 * [fruta del diablo: Mera Mera](https://onepiece.fandom.com/es/wiki/Fruta_Mera_Mera)
 * [Barco pirata](https://onepiece.fandom.com/es/wiki/Piratas_Spade#Barco)
 * [Bote individual](https://onepiece.fandom.com/es/wiki/Striker)
-* Haki
-    * Observación
-    * Armadura
-    * rey
+* [Haki](https://onepiece.fandom.com/es/wiki/Haki)
+    * [Observación](https://onepiece.fandom.com/es/wiki/Haki/Kenbunshoku_haki)
+    * [Armadura](https://onepiece.fandom.com/es/wiki/Haki/Busoshoku_haki)
+    * [rey](https://onepiece.fandom.com/es/wiki/Haki/Haoshoku_haki)
 
 ## Reales
 |    equipo     | marca | procesador | RAM | tarjeta gráfica |  sistema operativo |
