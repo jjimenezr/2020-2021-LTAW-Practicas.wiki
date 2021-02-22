@@ -1,7 +1,7 @@
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/portada.PNG)
 # Índice
 * [Detalles del autor](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-del-autor)
-    * Ficticios
+    * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios)
     * Reales
 * Detalles técnicos
     * Ficticios
