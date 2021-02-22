@@ -14,14 +14,14 @@
 Bienvenido navegante del Grand Line, comenzaremos esta wiki con unos datos curiosos sobre mi
 
 ## Ficticios
-Hola, soy el segundo al mando de la banda pirata mas temida de los 4 mares, la banda de Barbablanca, mis padres son el rey de los piratas, al cual odio, y Portgas D. Rouge, aunque considero a mi capitán mi verdadero padre, tengo también dos hermanos muy revoltosos, Sabo y Monkey D. Luffy, además soy capitán de los Piratas Spade, mi recompensa es de 550 millones de berrys, poseo la fruta mera mera por lo que soy un hobre de fuego y mi sueño es llegar a ser uno de los piratas mas reconocidos del mundo.  
+Hola, soy el segundo al mando de la banda pirata mas temida de los 4 mares, la banda de *Barbablanca*, mis padres son el rey de los piratas, al cual odio, y Portgas D. Rouge, aunque considero a mi capitán mi verdadero padre, tengo también dos hermanos muy revoltosos, **Sabo** y **Monkey D. Luffy**, además soy capitán de *los Piratas Spade*, mi recompensa es de **550 millones de berrys**, poseo la fruta mera mera por lo que soy un hobre de fuego y mi sueño es llegar a ser uno de los piratas mas reconocidos del mundo.  
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/Ace.jpg) 
 
 Pero ahora en serio...  
 
 ## Reales
 Soy Javier Jimenez Ramiro, tengo 22 años y soy de Jaén capital, un andaluz de pura cepa.  
-Como se puede observar me encanta el anime, los videojuegos y la programación, o al menos lo que se de ella me encanta, también me estoy iniciando en el mundo de los comics, daría el pego perfectamente para participar en The Big Bang Theory.  
+Como se puede observar me encanta el *anime*, los *videojuegos* y la *programación*, o al menos lo que se de ella me encanta, también me estoy iniciando en el mundo de los *comics*, daría el pego perfectamente para participar en **The Big Bang Theory**.  
 He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerca de conseguir la ingeniería.  
 * Puedes ver otras prácticas como son:
     * [Ptavi](https://gitlab.etsit.urjc.es/users/j.jimenezr.2016/projects)
@@ -35,9 +35,9 @@ He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerc
 Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea más fácil
 
 ## Ficticios
-* fruta del diablo: Mera Mera
-* Barco pirata
-* Bote individual
+* [fruta del diablo: Mera Mera](https://onepiece.fandom.com/es/wiki/Fruta_Mera_Mera)
+* [Barco pirata](https://onepiece.fandom.com/es/wiki/Piratas_Spade#Barco)
+* [Bote individual](https://onepiece.fandom.com/es/wiki/Striker)
 * Haki
     * Observación
     * Armadura
