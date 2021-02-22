@@ -8,7 +8,7 @@
     * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales-1)
 * [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#enlaces-de-interes)
 * [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#licencia)
-* [Créditos]()
+* [Créditos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#cr%C3%A9ditos)
 
 # Detalles del autor
 Bienvenido navegante del Grand Line, comenzaremos esta wiki con unos datos curiosos sobre mi
