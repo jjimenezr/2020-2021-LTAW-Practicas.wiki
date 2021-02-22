@@ -5,7 +5,7 @@
     * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales)
 * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-t%C3%A9cnicos)
     * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios-1)
-    * Reales
+    * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales-1)
 * Enlaces de interés
 * Licencia
 * Créditos
