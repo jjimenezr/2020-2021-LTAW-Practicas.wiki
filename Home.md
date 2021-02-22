@@ -7,8 +7,8 @@
     * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios-1)
     * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales-1)
 * [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#enlaces-de-interes)
-* Licencia
-* Créditos
+* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#licencia)
+* [Créditos]()
 
 # Detalles del autor
 Bienvenido navegante del Grand Line, comenzaremos esta wiki con unos datos curiosos sobre mi
@@ -57,3 +57,6 @@ Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea m
 
 # Licencia
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
+
+# Créditos
+La imagen de Portgas D. Ace: https://www.google.com/url?sa=i&url=https%3A%2F%2Faminoapps.com%2Fc%2Fanimeymangashonen%2Fpage%2Fitem%2Fportgas-d-ace%2F0vaJ_PQSZIQ54DqrJqNPW8Y3KXbMxo1dn&psig=AOvVaw1gNQ7M6mcFwpO1B6pHYP6I&ust=1614094201466000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOC7z9zn_e4CFQAAAAAdAAAAABAQ
