@@ -6,7 +6,7 @@
 * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-t%C3%A9cnicos)
     * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios-1)
     * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales-1)
-* Enlaces de interés
+* [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#enlaces-de-interes)
 * Licencia
 * Créditos
 
@@ -54,3 +54,6 @@ Vamos a pasar con algunas herramientas que hacen que esto y la vida pirata sea m
 * [MyTeachingURJC](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L2:-Practica-0_2)
 * [ObiJuan](https://github.com/Obijuan)
 * [URJC](https://www.urjc.es/)
+
+# Licencia
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
