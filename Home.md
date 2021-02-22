@@ -26,6 +26,6 @@ He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerc
     * [Ptavi](https://gitlab.etsit.urjc.es/users/j.jimenezr.2016/projects)
     * [Csaai](https://github.com/jjimenezr/2018-19-CSAAI-Pong)
 * Me puedes encontrar en:
-    * Twitter
-    * Instagram
-    * Github   
+    * [Twitter](https://twitter.com/Jjimenezramiro)
+    * [Instagram](https://www.instagram.com/j.jimenezramiro/)
+    * [Github](https://github.com/jjimenezr)   
