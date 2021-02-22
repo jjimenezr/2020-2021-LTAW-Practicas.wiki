@@ -1,7 +1,7 @@
 # Home
 * [Principal](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki)
 # Practicas de LTAW
-* P0
+* [P0](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/tree/main/P0)
 * P1
 * P2
 * P3
