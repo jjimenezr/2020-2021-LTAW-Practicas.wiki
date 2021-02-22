@@ -3,7 +3,7 @@
 * [Detalles del autor](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-del-autor)
     * [Ficticios](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#ficticios)
     * [Reales](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#reales)
-* Detalles técnicos
+* [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki#detalles-t%C3%A9cnicos)
     * Ficticios
     * Reales
 * Enlaces de interés
