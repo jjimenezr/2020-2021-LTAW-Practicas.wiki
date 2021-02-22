@@ -23,9 +23,8 @@ Soy Javier Jimenez Ramiro, tengo 22 años y soy de Jaén capital, un andaluz de 
 Como se puede observar me encanta el anime, los videojuegos y la programación, o al menos lo que se de ella me encanta, también me estoy iniciando en el mundo de los comics, daría el pego perfectamente para participar en The Big Bang Theory.  
 He completado la ESO y Bachiller tecnológico en Jaén y estoy cada vez mas cerca de conseguir la ingeniería.  
 * Puedes ver otras prácticas como son:
-    * Ptavi
-    * Csaai
-    * Gyv 3D
+    * [Ptavi](https://gitlab.etsit.urjc.es/users/j.jimenezr.2016/projects)
+    * [Csaai](https://github.com/jjimenezr/2018-19-CSAAI-Pong)
 * Me puedes encontrar en:
     * Twitter
     * Instagram
