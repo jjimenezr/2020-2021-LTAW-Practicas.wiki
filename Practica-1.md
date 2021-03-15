@@ -20,7 +20,12 @@ Primero, creamos tanto el server como las variables que nos ayudaran en todo el 
 # Detalles de uso
 Hola de nuevo! soy Ace, el capitán de los Spade pirates y miembro orgulloso de Barbablanca y te vengo a explicar todo lo que tiene de especial esta maravillosa página web.  
   
+Bueno comenzamos con la página de inicio, no me digas que no es una chulada, y tiene muchísimas cosas! arriba a la izquierda aparece el logo de la tienda, a su lado y en el centro superior de la página un logo y en la parte izquierda un carrito, el cual si pulsas hace sonido, es super divertido! después ocupando toda la pagina encontramos 4 iconos los cuales nos llevan a los productos de nuestra tienda, en la parte superior izquierda encontramos Dragon Ball, en la parte superior derecha está Fairy Tail, en la inferior izquierda Naruto y en la inferior derecha mi mundo, One Piece, las 4 son paginas HTML con CSS y Javascript, pero explicándote una te las explico todas porque funcionan igual, dentro de ellas te encuentras el logo, el lema y el carrito en la misma posición que antes, solo que esta vez a parte del carrito hacer sonido al pulsarlo, el logo al pulsarlo te lleva a la pagina principal, con un pequeño inconveniente, al volver a pulsar en los iconos del inicio puede haber errores de carga de ciertas imágenes o diseños, perdona por las molestias.  
   
+Bueno siguiendo con el tema, en cada pagina hay 3 productos distintos con su descripción algo cómica, y al lado de cada uno de ellos hay un botón con una imagen de una rupia, y sí, has acertado, es el botón de compra el cual hace un sonido muy gracioso cuando lo pulsas, llevo todo el día jugando con ellos!.  
+  
+Eso es todo sobre la tienda como has podido observar las mejoras son: el favicon, los sonidos, aun mas productos que los pedidos en las especificaciones y un montón de creatividad, espero que te haya gustado y hasta la próxima pirata!
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ace_p1.jpg)   
 
 # Enlaces de Interés
 * [One Piece](https://onepiece.fandom.com/es/wiki/One_Piece_Wiki)
@@ -30,3 +35,6 @@ Hola de nuevo! soy Ace, el capitán de los Spade pirates y miembro orgulloso de 
 
 # Licencia
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
+
+# Créditos
+La imagen de Portgas D. Ace: https://www.google.com/url?sa=i&url=https%3A%2F%2Fbuhomag.elmundo.es%2Fentretenimiento%2Fportgas-d-ace-spin-off-one-piece%2F&psig=AOvVaw2OQcruabuNI69Kmq8uqRmD&ust=1615911168799000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjm38DYsu8CFQAAAAAdAAAAABAJ
