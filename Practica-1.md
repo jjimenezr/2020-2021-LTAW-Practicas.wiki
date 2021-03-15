@@ -14,7 +14,7 @@ para los detalles de uso será Ace el que tome la palabra, disfruta del viaje!
 # Detalles Técnicos
 Hola! para comenzar me gustaría decirte que me alegro de verte de nuevo y para seguir comentarte que esta práctica se ha hecho con Node.js, además de Javascript, HTML, y CSS.  
   
-Para poner en marcha la tienda debes abrir un terminal en la carpeta llamada P1, una vez ahí ejecutarás el comando: `node Tienda.js`. Con esto conseguiremos iniciar el servidor, hablemos un poco del código.  
+Para poner en marcha la tienda debes abrir un terminal en la carpeta llamada P1, una vez ahí ejecutarás el comando: `node Tienda.js`. Con esto conseguiremos iniciar el servidor, una vez hecho esto debes irte al navegador y escribir en la barra de búsqueda '127.0.0.1:9000', ya que el servidor escucha en el puerto 9000, hablemos un poco del código.  
   
 Primero, creamos tanto el server como las variables que nos ayudaran en todo el recorrido, hecho esto creamos el server, este server primero recoge la petición del cliente y distingue entre tres tipos de peticiones, bien si es la página principal, si es el icono que aparece en la página encima de la barra de búsqueda del navegador o bien si es cualquier otra petición de nuestra tienda, hecho esto lee el fichero pedido y le da valor según su extensión al tipo de archivo que es, si da error, la tienda devuelve un mensaje de error además de una pagina HTML indicando que no se ha encontrado el recurso, si es correcto devuelve el recurso pedido con un mensaje de que todo va bien.
 
@@ -26,7 +26,9 @@ Bueno comenzamos con la página de inicio, no me digas que no es una chulada, y 
 Bueno siguiendo con el tema, en cada pagina hay 3 productos distintos con su descripción algo cómica, y al lado de cada uno de ellos hay un botón con una imagen de una rupia, y sí, has acertado, es el botón de compra el cual hace un sonido muy gracioso cuando lo pulsas, llevo todo el día jugando con ellos!.  
   
 Eso es todo sobre la tienda como has podido observar las mejoras son: el favicon, los sonidos, aun mas productos que los pedidos en las especificaciones y un montón de creatividad, espero que te haya gustado y hasta la próxima pirata!
-![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ace_p1.jpg)   
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P1/wiki/ace_p1.jpg)
+  
+nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir el sonido o clicar antes en la página para escucharlos.   
 
 # Enlaces de Interés
 * [One Piece](https://onepiece.fandom.com/es/wiki/One_Piece_Wiki)
