@@ -1,2 +1,19 @@
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P2/wiki/portada_p2.PNG)
 # Índice
+* [Detalles de la práctica](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#detalles-de-la-pr%C3%A1ctica)
+    * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#detalles-t%C3%A9cnicos)
+    * [Detalles de uso](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#detalles-de-uso)
+* [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#enlaces-de-inter%C3%A9s)
+* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#licencia)
+* [Créditos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#cr%C3%A9ditos)
+
+# Detalles de la Práctica
+Hacía mucho que no te veía, te voy a explicar como navegar por estos mares turbulentos y sujetos a cambios, agarrate fuerte podría haber reyes marinos, para los detalles técnicos te hablará Javier,
+para los detalles de uso será Ace el que tome la palabra, igual que la vez anterior, disfruta del viaje!
+
+# Detalles Técnicos
+Hola! para comenzar me gustaría decirte que me alegro de verte de nuevo y para seguir comentarte que esta práctica se ha hecho con Node.js, además de Javascript, HTML, y CSS.  
+  
+Para poner en marcha la tienda debes abrir un terminal en la carpeta llamada P2, una vez ahí ejecutarás el comando: `node Tienda.js`. Con esto conseguiremos iniciar el servidor, una vez hecho esto debes irte al navegador y escribir en la barra de búsqueda '127.0.0.1:9000', ya que el servidor escucha en el puerto 9000, hablemos un poco del código.
+
+En esta práctica hay 3 principales novedades, la primera es que ahora en la página de inicio aparece arriba a la derecha un enlace de inicio de sesión con el que podremos registrarnos si nuestro login aparece en el json creado con toda la información de la tienda, la segunda es que el carrito tiene funcionalidad únicamente en la pagina principal en las demás esta de adorno simplemente, podremos comprar artículos con el botón de rupia que llevan al lado de sus descripciones y al utilizar el carrito en la pagina principal nos aparecerá un formulario de compra siempre y cuando estemos registrados si no no funcionara y una lista con los productos comprados, al añadir nuestra calle y tarjeta se guardara tu pedido en el json y se redireccionara a una pagina en la que se confirma tu pedido y puedes volver mediante un enlace a la pagina principal de nuevo, estas dos novedades implementadas con cookies, por ultimo la tercera novedad es que al final de la pagina principal aparece una barra para poder buscar productos, a partir de escribir 3 letras en ella se te darán opciones debajo de esta y al pulsar enter si solo hay una opción se te redireccionara a la pagina de ese producto, si en las opciones hubiera mas de uno se te redireccionara al primero que aparezca.
