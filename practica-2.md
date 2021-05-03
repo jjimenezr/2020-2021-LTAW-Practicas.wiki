@@ -4,7 +4,7 @@
     * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#detalles-t%C3%A9cnicos)
     * [Detalles de uso](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#detalles-de-uso)
 * [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#enlaces-de-inter%C3%A9s)
-* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#licencia)
+* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#licencia)
 * [Créditos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/Practica-1#cr%C3%A9ditos)
 
 # Detalles de la Práctica
