@@ -41,3 +41,6 @@ nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir 
 
 # Licencia
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
+
+# Créditos
+La imagen de Portgas D. Ace: https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.tierragamer.com%2Fone-piece-ace-puno-de-fuego-cosplay%2F&psig=AOvVaw2cIxdtpJ8FKrLz0SVDjzMU&ust=1620128810119000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjSzbG4rfACFQAAAAAdAAAAABAE
