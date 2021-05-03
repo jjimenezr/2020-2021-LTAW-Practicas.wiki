@@ -28,3 +28,16 @@ Para empezar en el enlace de iniciar sesión si pulsas iremos a una pagina para 
 Luego si hemos estado comprando en la tienda pulsando el botón de al lado de los productos para llevárnoslos al carrito(el de la rupia verde), podremos pulsar en el carrito ya estando registrados y nos saldrá un formulario donde poner nuestra dirección y nuestra tarjeta, creo que no podrán enviarme mi pedido al barco tendrá que recogérmelo en la isla la bandido Dadan, una vez habiendo puesto la calle y la tarjeta dos muchachos bastante fuertes y misteriosos te llevaran a la pagina donde te informan que tu pedido esta hecho y te lo traerán 25 alumnos muy poco cuidadosos, me gustaría enfrentarme a alguno de ellos!
 
 Por ultimo tenemos la barra de búsqueda en la pagina principal al final, la cual ya ha explicado mi compañero, me ha quitado mi trabajo! bueno espero que haya sido util y disfrutes gastándote todo tu dinero, yo estoy ahorrando para regarle el one piece a Shirohige, nos vemos!
+
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P2/wiki/ace_p2.jpg)
+  
+nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir el sonido o clicar antes en la página para escucharlos.   
+
+# Enlaces de Interés
+* [One Piece](https://onepiece.fandom.com/es/wiki/One_Piece_Wiki)
+* [MyTeachingURJC](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/L2:-Practica-0_2)
+* [ObiJuan](https://github.com/Obijuan)
+* [URJC](https://www.urjc.es/)
+
+# Licencia
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
