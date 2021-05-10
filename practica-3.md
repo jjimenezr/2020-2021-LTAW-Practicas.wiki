@@ -29,7 +29,7 @@ Si entrase un miembro más el mismo chat te lo dirá y a ese nuevo le dará la b
 
 el último comando es un extra y es /misiones, con este puedes ver que misiones hay disponibles, yo me estoy pensando en enfrentarme a Acnologia dicen que es un dragón muy fuerte y quiero mostrarle mi fuego interior, bueno espero que te haya gustado y si ves a Luffy o a Sabo conectados diles que los echo de menos, hasta luego!
 
-![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P2/wiki/ace_p2.jpg)
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/ace_3.jpg)
   
 nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir el sonido o clicar antes en la página para escucharlos.   
 
