@@ -1,4 +1,4 @@
-![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P2/wiki/portada_p2.PNG)
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/portada_p3.PNG)
 # Índice
 * [Detalles de la práctica](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#detalles-de-la-pr%C3%A1ctica)
     * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-2#detalles-t%C3%A9cnicos)
