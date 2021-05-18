@@ -25,7 +25,7 @@ Cuando se abre la ventana podemos ver que es muy colorido me recuerda al barco d
 
 Por ultimo me gustaría despedirme de ti, gracias por escucharme y dedicarme tu tiempo, me lo he pasado muy bien contigo y siempre serás bienvenido en nuestra banda, espero que tu también estés contento y que si alguna vez ves a luffy o sabo les des recuerdos de mi y pases un buen rato con ellos, nos vemos!.
 
-![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P3/wiki/ace_3.jpg)
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/ace.jpg)
   
 nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir el sonido o clicar antes en la página para escucharlos.
 
