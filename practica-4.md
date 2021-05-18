@@ -43,4 +43,5 @@ nota 2: el diseño css esta inspirado en concreto en las cartas de yugioh! te mu
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/raw/main/P0/wiki/licencia.png)
 
 # Créditos
-La imagen de Portgas D. Ace y sus compañeros: https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.zerochan.net%2F447655&psig=AOvVaw0x2k4cM4eoT4OuTOTt8Fqn&ust=1620745065367000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJC0yu2wv_ACFQAAAAAdAAAAABAD
+La imagen de las cartas: https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.x5.com.ar%2Fjass.asp%3Fiid%3D366510649%26cid%3D62&psig=AOvVaw0SSbeE7aTmFGBC9_1i8wxC&ust=1621424654097000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMDc1ueT0_ACFQAAAAAdAAAAABAK
+La imagen de Ace: https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.besthdwallpaper.com%2Funa-pieza%2Fone-piece-portgas-d-ace-pirata-dt_es-17954.html&psig=AOvVaw0Yy6xTdvBTOnuuwewV70Vg&ust=1621424068509000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNijkOWU0_ACFQAAAAAdAAAAABAF
