@@ -29,7 +29,9 @@ Por ultimo me gustaría despedirme de ti, gracias por escucharme y dedicarme tu 
   
 nota: para escuchar los sonidos dependiendo del navegador tendrás que permitir el sonido o clicar antes en la página para escucharlos.
 
-nota 2: el diseño css esta inspirado en concreto en las cartas de yugioh! te muestro de donde ha salido la inspiración.   
+nota 2: el diseño css esta inspirado en concreto en las cartas de yugioh! te muestro de donde ha salido la inspiración. 
+
+![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/yugi.jpg)  
 
 # Enlaces de Interés
 * [One Piece](https://onepiece.fandom.com/es/wiki/One_Piece_Wiki)
