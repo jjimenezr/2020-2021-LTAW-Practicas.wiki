@@ -14,7 +14,7 @@ para los detalles de uso será Ace el que tome la palabra, disfruta del viaje!
 # Detalles Técnicos
 Hola! empecemos con los ultimos detalles tecnicos que te explicaré, antes de nada decirte que este tiempo juntos ha sido maravilloso y espero que volvamos a encontrarnos pronto.
 
-Para empezar tienes que descargarte como siempre la práctica 4 al completo y antes de nada meterte en el fichero 'package.json'
+Para empezar tienes que descargarte como siempre la práctica 4 al completo y antes de nada meterte en el fichero **package.json**
 
 # Detalles de uso
 Hola de nuevo! soy Ace, el capitán de los Spade pirates y miembro orgulloso de Barbablanca, me estas empezando a caer bien, voy a explicarte a charlar con toda la banda por chat, yo me paso horas riéndome con Tatch o hablando con Marco, además de hacerle bromas a los novatos junto a Vista y Jozu.
