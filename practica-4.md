@@ -12,13 +12,9 @@ Hola por última vez, me da pena despedirme de ti lo he pasado genial este tiemp
 para los detalles de uso será Ace el que tome la palabra, disfruta del viaje!
 
 # Detalles Técnicos
-Hola! para comenzar me gustaría decirte que me alegro de verte de nuevo y que sigas aquí una y otra vez y para seguir comentarte que esta práctica se ha hecho con Node.js, socket y express además de Javascript, HTML, y CSS.  
-  
-Para poner en marcha la tienda debes abrir un terminal en la carpeta llamada P3, una vez ahí ejecutarás el comando: `node fairy_chat.js`. Con esto conseguiremos iniciar el servidor, una vez hecho esto debes irte al navegador y escribir en la barra de búsqueda '127.0.0.1:9000', ya que el servidor escucha en el puerto 9000, hablemos un poco del código.
+Hola! empecemos con los ultimos detalles tecnicos que te explicaré, antes de nada decirte que este tiempo juntos ha sido maravilloso y espero que volvamos a encontrarnos pronto.
 
-Este maravilloso chat cuenta con un servidor y uno o varios clientes ejecutados desde un mismo programa cliente, el servidor cuenta con resolución de peticiones de http además de las peticiones de socket, puede haber tantos clientes cómo quieras y a través del chat se pueden comunicar entre ellos, necesitaras tener instalado express, socket y socket.io para poder utilizar todas las funcionalidades, se pueden instalar con `npm i (programa a instalar)`, teniendo esto ya podrás disfrutar de este chat al completo, utiliza algunos de los comandos que te explicare a continuación para ver todas las funcionalidades y extras. 
-
-Como extra he añadido sonido cuando llega un mensaje sea el que sea además de un nuevo comando que le da un poco de ambiente y hace que te metas un poco mas en este mundo fantástico de fairy tail en el que esta ambientado este chat.
+Para empezar tienes que descargarte como siempre la práctica 4 al completo y antes de nada meterte en el fichero 'package.json'
 
 # Detalles de uso
 Hola de nuevo! soy Ace, el capitán de los Spade pirates y miembro orgulloso de Barbablanca, me estas empezando a caer bien, voy a explicarte a charlar con toda la banda por chat, yo me paso horas riéndome con Tatch o hablando con Marco, además de hacerle bromas a los novatos junto a Vista y Jozu.
