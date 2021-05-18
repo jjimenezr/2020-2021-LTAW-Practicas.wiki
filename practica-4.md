@@ -1,15 +1,15 @@
 ![](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/blob/main/P4/wiki/portada_p4.PNG)
 # Índice
-* [Detalles de la práctica](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#detalles-de-la-pr%C3%A1ctica)
-    * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#detalles-t%C3%A9cnicos)
-    * [Detalles de uso](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#detalles-de-uso)
-* [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#enlaces-de-inter%C3%A9s)
-* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#licencia)
-* [Créditos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-3#cr%C3%A9ditos)
+* [Detalles de la práctica](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#detalles-de-la-pr%C3%A1ctica)
+    * [Detalles técnicos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#detalles-t%C3%A9cnicos)
+    * [Detalles de uso](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#detalles-de-uso)
+* [Enlaces de interés](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#enlaces-de-inter%C3%A9s)
+* [Licencia](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#licencia)
+* [Créditos](https://github.com/jjimenezr/2020-2021-LTAW-Practicas/wiki/practica-4#cr%C3%A9ditos)
 
 # Detalles de la Práctica
-Me estoy acostumbrando a ti, te voy a explicar a comunicarte por el chat mágico y pirata, entramos ya en el nuevo mundo, esto se pone interesante, para los detalles técnicos te hablará Javier,
-para los detalles de uso será Ace el que tome la palabra, igual que la vez anterior, disfruta del viaje!
+Hola por última vez, me da pena despedirme de ti lo he pasado genial este tiempo, te voy a explicar a como utilizar electron junto con el chat, nos enfrentamos al último viaje, como siempre, para los detalles técnicos te hablará Javier,
+para los detalles de uso será Ace el que tome la palabra, disfruta del viaje!
 
 # Detalles Técnicos
 Hola! para comenzar me gustaría decirte que me alegro de verte de nuevo y que sigas aquí una y otra vez y para seguir comentarte que esta práctica se ha hecho con Node.js, socket y express además de Javascript, HTML, y CSS.  
